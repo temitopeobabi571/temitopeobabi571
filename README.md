@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Temitope 👋
 
-<!--
-**temitopeobabi571/temitopeobabi571** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught data analytics learner with about five years of remote customer support and CRM experience.
 
-Here are some ideas to get you started:
+## What I'm learning
+- Data analytics with Excel, Power BI and Python
+- Linux command line
+- Open source contribution
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open source
+- Contributed patches to the Linux kernel through the Outreachy contribution period (2026), including one patch applied to the sound subsystem tree.
+
+## Background
+Remote customer support, CRM, telesales and data entry. I enjoy accurate records, clear communication and learning new tools.
